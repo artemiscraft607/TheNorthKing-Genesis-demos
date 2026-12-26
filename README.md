@@ -1,6 +1,6 @@
 # The North King for Sega Genesis: Demo Archive
 
-https://github.com/artemiscraft607/TheNorthKing-Genesis-demos/blob/main/cart.png
+![Model](https://github.com/artemiscraft607/TheNorthKing-Genesis-demos/blob/main/cart.png)
 
 this entire repo is made to archive all the current builds to the date.
 a lot of info may be scarce or missing but I will do my best to catalog all the files I've done in this project.
