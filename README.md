@@ -17,7 +17,7 @@ Map to Builds and BTS documents:
 the current official music for the will not be posted here but will be available to download from the release site.
 I'll keep uploading more files when im able to.
 
-visit Right-target-studio.itch.io to download the official release
+visit ![link](Right-target-studio.itch.io) to download the official release
 physical copies coming soon.
 
 
